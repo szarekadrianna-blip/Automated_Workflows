@@ -1,0 +1,15 @@
+database: C:\Users\ada\Downloads\automated_workflows_lab05\work\catalogue.sqlite
+science:
+  stage: ndvi_v1
+  grid_policy: require_match
+  scaling: asset_metadata
+  mask_policy: nodata_only
+  denominator_epsilon: 1.0e-06
+  min_valid_fraction: 0.1
+  calibration: null
+  inputs:
+    red: input-331652850adaf4329993d875808c8f484f0193258669c91175a7e127aa51489c
+    nir: input-fba7326c264aca47b39ccef5b6423d14e8fab639d62b4fa5c47fe5d65fa82232
+runtime:
+  output_dir: C:\Users\ada\Downloads\automated_workflows_lab05\work\outputs
+  log_dir: C:\Users\ada\Downloads\automated_workflows_lab05\work\logs
