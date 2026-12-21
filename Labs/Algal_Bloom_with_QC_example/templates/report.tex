@@ -1,0 +1,65 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=17mm,top=15mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet,courier}
+\usepackage{graphicx,xcolor,booktabs}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\definecolor{ink}{HTML}{143247}
+\definecolor{sea}{HTML}{007667}
+\definecolor{quiet}{HTML}{486678}
+\definecolor{pale}{HTML}{EAF3F2}
+\definecolor{warn}{HTML}{A74820}
+\definecolor{line}{HTML}{C8D9DF}
+\newcommand{\smallcap}[1]{{\color{sea}\fontsize{9}{11}\selectfont\bfseries #1}}
+\newcommand{\heading}[1]{\par{\color{ink}\fontsize{13}{15}\selectfont\bfseries #1}\par\vspace{1.6mm}}
+\newcommand{\stat}[2]{\begin{minipage}[t]{0.24\linewidth}\raggedright
+  {\color{quiet}\fontsize{9}{11}\selectfont #1\par}\vspace{1.6mm}
+  {\fontsize{17}{20}\selectfont #2\par}\end{minipage}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{line}\rule{\linewidth}{0.55pt}}\par}
+\begin{document}
+\color{ink}
+\smallcap{LAKE ERIE\enspace /\enspace SENTINEL-2\enspace /\enspace @@CADENCE@@ QC}
+\hfill{\color{quiet}\small @@DATES@@\enspace UTC}
+\par\vspace{2.8mm}
+{\fontsize{23}{26}\selectfont\bfseries @@TITLE@@\par}
+\vspace{1.8mm}
+{\color{quiet}\fontsize{10.5}{13}\selectfont Western basin\enspace /\enspace 41.78 N, 83.25 W\enspace /\enspace 20 m grid\enspace /\enspace @@MODE@@\par}
+\vspace{4.5mm}
+\setlength{\fboxsep}{3.6mm}
+\colorbox{pale}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+{\fontsize{11}{14}\selectfont\color{@@COLOR@@}\bfseries @@STATUS@@}\hfill
+{\small @@AGE@@}\par\vspace{1.4mm}
+{\fontsize{10.5}{13}\selectfont\raggedright @@DECISION@@\par}
+\end{minipage}}
+\par\vspace{4.8mm}
+@@STATS@@
+\par\vspace{2.7mm}\ruleline
+\vspace{3mm}
+\heading{@@CHARTTITLE@@}
+\includegraphics[width=\linewidth]{figure.png}\par
+{\small\color{quiet}\raggedright @@CAPTION@@\par}
+\vspace{4.2mm}
+\heading{@@TABLETITLE@@}
+{\small\renewcommand{\arraystretch}{1.27}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}@@COLS@@@{}}
+\toprule
+@@TABLE@@
+\bottomrule
+\end{tabular*}\par}
+\vspace{3mm}
+{\fontsize{10}{12}\selectfont\raggedright @@NOTE@@\par}
+\vspace{5.5mm}
+\smallcap{TRY THIS QUERY}\hfill{\small\color{quiet}Open qc.sqlite in the report folder}\par
+\vspace{1.7mm}
+{\fontsize{9.5}{11.5}\selectfont\ttfamily\raggedright @@QUERY@@\par}
+\vfill
+\ruleline
+\vspace{2.5mm}
+\smallcap{READING THE RESULT}\par\vspace{1.2mm}
+{\fontsize{9.3}{11.7}\selectfont\color{quiet}\raggedright @@RULES@@\par}
+\vspace{3.1mm}
+{\color{quiet}\fontsize{8}{10}\selectfont @@FOOTER@@\par\vspace{0.6mm}@@CREDIT@@\par}
+\end{document}

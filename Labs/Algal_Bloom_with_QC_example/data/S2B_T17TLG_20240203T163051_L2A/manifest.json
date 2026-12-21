@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "endpoint": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-c1-l2a",
+  "downloaded_at": "2026-12-20T17:57:00.359851Z",
+  "source": "Earth Search C1 HTTPS ranges",
+  "complete": true,
+  "members": [
+    {
+      "member_id": "S2B_T17TLG_20240203T163051_L2A",
+      "item_file": "item.json",
+      "aoi_name": "erie",
+      "bands": {
+        "red": {
+          "file": "red.tif",
+          "plan": {
+            "asset_key": "red",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/17/T/LG/2024/2/S2B_T17TLG_20240203T163051_L2A/B04.tif",
+            "crs": "EPSG:32617",
+            "source_shape": [
+              10980,
+              10980
+            ],
+            "source_transform": [
+              10.0,
+              0.0,
+              300000.0,
+              0.0,
+              -10.0,
+              4700040.0
+            ],
+            "window": [
+              1214,
+              7110,
+              175,
+              229
+            ],
+            "shape": [
+              229,
+              175
+            ],
+            "transform": [
+              10.0,
+              0.0,
+              312140.0,
+              0.0,
+              -10.0,
+              4628940.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              -83.26,
+              41.77,
+              -83.24,
+              41.79
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "d2db5f804db0617337f9661e98d11b3e4863f55d4fee4d52d68df6bd781bb40b",
+          "size_bytes": 50082
+        },
+        "rededge1": {
+          "file": "rededge1.tif",
+          "plan": {
+            "asset_key": "rededge1",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/17/T/LG/2024/2/S2B_T17TLG_20240203T163051_L2A/B05.tif",
+            "crs": "EPSG:32617",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              300000.0,
+              0.0,
+              -20.0,
+              4700040.0
+            ],
+            "window": [
+              606,
+              3554,
+              89,
+              116
+            ],
+            "shape": [
+              116,
+              89
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              312120.0,
+              0.0,
+              -20.0,
+              4628960.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              -83.26,
+              41.77,
+              -83.24,
+              41.79
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "5e6ca354b581ece7d381e809608b224da671a1bf1a7a5f48b174a0ab3a3d9486",
+          "size_bytes": 17776
+        },
+        "scl": {
+          "file": "scl.tif",
+          "plan": {
+            "asset_key": "scl",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/17/T/LG/2024/2/S2B_T17TLG_20240203T163051_L2A/SCL.tif",
+            "crs": "EPSG:32617",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              300000.0,
+              0.0,
+              -20.0,
+              4700040.0
+            ],
+            "window": [
+              606,
+              3554,
+              89,
+              116
+            ],
+            "shape": [
+              116,
+              89
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              312120.0,
+              0.0,
+              -20.0,
+              4628960.0
+            ],
+            "dtype": "uint8",
+            "nodata": 0,
+            "scale": 1.0,
+            "offset": 0.0,
+            "aoi_bbox": [
+              -83.26,
+              41.77,
+              -83.24,
+              41.79
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "6f547342f570d931f754fabdb371d04aa76785ac34e846faf606868e387be1af",
+          "size_bytes": 1192
+        }
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "item_id": "S2B_T17TLG_20240203T163051_L2A",
+      "band": "red",
+      "network_bytes": 3407873,
+      "range_requests": 5,
+      "etag": "\"3b4635be7556fbdf7bbac7bbc040c7d8-23\""
+    },
+    {
+      "item_id": "S2B_T17TLG_20240203T163051_L2A",
+      "band": "rededge1",
+      "network_bytes": 1310721,
+      "range_requests": 4,
+      "etag": "\"8b9615cab63ac7044b167cdbcc8886fc-8\""
+    },
+    {
+      "item_id": "S2B_T17TLG_20240203T163051_L2A",
+      "band": "scl",
+      "network_bytes": 222978,
+      "range_requests": 2,
+      "etag": "\"054e3d5377efdb43f0b5031580f02b97\""
+    }
+  ]
+}

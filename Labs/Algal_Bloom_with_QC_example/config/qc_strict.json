@@ -1,0 +1,10 @@
+{
+  "science": {
+    "minimum_valid_fraction": 0.95,
+    "outside_nominal_fraction_review": 0.02,
+    "require_cloud_screening": true
+  },
+  "freshness_days": 10,
+  "candidate_fraction": 0.1,
+  "minimum_monthly_accepts": 2
+}

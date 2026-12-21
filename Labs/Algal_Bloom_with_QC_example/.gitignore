@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+work/
+reports/
+*.lab05.lock
+.ruff_cache/

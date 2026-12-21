@@ -1,0 +1,10 @@
+{
+  "product": "ndci",
+  "parameters": {"threshold": 0.03, "epsilon": 0.005},
+  "preparation": {
+    "resolution_m": 20,
+    "mask_policy": "scl",
+    "excluded_scl": [0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11],
+    "minimum_input_coverage": 0.999
+  }
+}
